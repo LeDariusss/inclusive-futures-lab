@@ -116,7 +116,7 @@ a:hover {
   color: var(--purple-dark);
 }
 
-/* Banner */
+/* Banner - feel free to change I like the look of this */
 
 .banner {
   background: linear-gradient(135deg, var(--purple) 0%, var(--purple-dark) 100%);
@@ -177,7 +177,7 @@ a:hover {
   max-width: 46rem;
 }
 
-/* Cards */
+/* Cards - found this from a inspo website think it would look cool */
 
 .cards {
   display: grid;
