@@ -17,12 +17,3 @@ Live site: https://ledariusss.github.io/inclusive-futures-lab/
 | Contact | `contact.html` | Location and email |
 
 Shared styles go in `css/style.css`, images in `images/`. Please don't edit another role's page without asking.
-
-## How to work on this 
-
-If you never used GIT before the list below can help or you can text group chat
-
-1. Accept the email invite
-2. Make a branch for your page: `git checkout -b research-page`.
-3. Commit, push, and open a pull request into `main`.
-4. Lets try to avoid adding straight to main
