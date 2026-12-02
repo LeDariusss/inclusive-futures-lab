@@ -222,15 +222,23 @@ a:hover {
   font-weight: 700;
   border-radius: 999px;
   text-decoration: none;
-  transition: transform 0.15s ease, background 0.15s ease;
+ transition: all 0.25s ease;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
 }
 
 .btn:hover {
   background: #f3c93f;
   color: var(--ink);
-  transform: translateY(-1px);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.2);
 }
-
+.btn:focus-visible { 
+  outline: 3x solid var(--gold);
+  outline-offset: 4px;
+}
+btn:active{
+  transform: translateY(0);
+}
 .banner-actions .btn {
   margin-top: 0;
 }
