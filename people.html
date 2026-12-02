@@ -4,19 +4,31 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>People | Inclusive Futures Lab</title>
-  <meta name="description" content="The Inclusive Futures Lab at the University at Albany researches how technology and AI can safely support people with intellectual and developmental disabilities.">
+  <meta name="description" content="Meet the director and members of the Inclusive Futures Lab at the University at Albany.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='22' fill='%23e8b923'/%3E%3Ccircle cx='24' cy='15' r='5' fill='%232a0f48'/%3E%3Cpath d='M12 36c2-7 7-11 12-11s10 4 12 11' fill='none' stroke='%232a0f48' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/nav.js" defer></script>
 </head>
 <body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
 
   <header class="site-header">
     <div class="container">
       <a class="brand" href="index.html">
-        <span class="brand-name">Inclusive Futures Lab</span>
-        <span class="brand-sub">University at Albany</span>
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="22" fill="#e8b923"/>
+          <circle cx="24" cy="15" r="5" fill="#2a0f48"/>
+          <path d="M12 36c2-7 7-11 12-11s10 4 12 11" fill="none" stroke="#2a0f48" stroke-width="4" stroke-linecap="round"/>
+          <path d="M9 24h6M33 24h6" stroke="#2a0f48" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Inclusive Futures Lab</span>
+          <span class="brand-sub">University at Albany · CEHC</span>
+        </span>
       </a>
-
-      <nav class="site-nav" aria-label="Main">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="research.html">Research</a></li>
@@ -28,91 +40,68 @@
     </div>
   </header>
 
-  <main>
+  <main id="main">
 
     <section class="banner">
       <div class="container">
         <p class="eyebrow">Meet the Team</p>
         <h1>People</h1>
-        <p>Faculty and students involved with the Inclusive Futures Lab.</p>
+        <p>The faculty and students behind the Inclusive Futures Lab.</p>
       </div>
     </section>
 
     <section class="section">
-  <div class="container">
-
-    <h2>Lab Members</h2>
-
-    <p>
-      The Inclusive Futures Lab includes faculty leadership and student
-      researchers who share an interest in accessibility, cybersecurity,
-      assistive technology, and artificial intelligence.
-    </p>
-
-    <div class="people">
-
-      <article class="person">
-        <div class="avatar" aria-hidden="true">CJ</div>
-
-        <h3>Crystal Jones-Howe</h3>
-
-        <p class="role">
-          Lab Director and Adjunct Instructor,
-          Department of Cybersecurity, University at Albany
+      <div class="container">
+        <h2>Lab Members</h2>
+        <p class="lead">
+          Our team brings together cybersecurity, informatics, and disability
+          services expertise.
         </p>
-      </article>
-
-      <article class="person">
-        <div class="avatar" aria-hidden="true">MC</div>
-
-        <h3>Maya Chen</h3>
-
-        <p class="role">
-          Ph.D. Student, Informatics, University at Albany
-        </p>
-      </article>
-
-      <article class="person">
-        <div class="avatar" aria-hidden="true">JR</div>
-
-        <h3>Jordan Rivera</h3>
-
-        <p class="role">
-          Undergraduate Student, Cybersecurity, University at Albany
-        </p>
-      </article>
-
-    </div>
-
-  </div>
-</section>
+        <div class="people">
+          <article class="person lead-person">
+            <div class="avatar" aria-hidden="true">CJ</div>
+            <h3>Crystal Jones-Howe</h3>
+            <p class="title">Lab Director</p>
+            <p class="role">Adjunct Instructor, Department of Cybersecurity, University at Albany</p>
+            <p class="role"><a href="mailto:CJones-Howe@albany.edu">CJones-Howe@albany.edu</a></p>
+          </article>
+          <article class="person">
+            <div class="avatar" aria-hidden="true">MC</div>
+            <h3>Maya Chen</h3>
+            <p class="title">Ph.D. Student</p>
+            <p class="role">Informatics, University at Albany</p>
+          </article>
+          <article class="person">
+            <div class="avatar" aria-hidden="true">JR</div>
+            <h3>Jordan Rivera</h3>
+            <p class="title">Undergraduate Student</p>
+            <p class="role">Cybersecurity, University at Albany</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
     <section class="section alt">
-      <div class="container">
-
-        <h2>Student Involvement</h2>
-
-        <p>
-          The lab encourages both undergraduate and graduate students to get
-          involved in research and technology-focused projects. Students can
-          gain experience while learning about accessibility, cybersecurity,
-          and ethical uses of technology.
-        </p>
-
-        <p>
-          Working with faculty and other students provides opportunities to
-          develop research skills, collaborate on projects, and learn about
-          challenges that affect individuals with disabilities and their
-          support networks.
-        </p>
-
-        <p>
-          This webpage was created as part of a college web development
-          project. The purpose of the page is to provide information about
-          the people involved in the Inclusive Futures Lab while
-          demonstrating web design and development skills.
-        </p>
-
+      <div class="container two-col">
+        <div>
+          <h2>Join the Lab</h2>
+          <p class="lead">
+            The lab is open to undergraduate and graduate students interested
+            in assistive technology, accessibility, cybersecurity, and ethical
+            AI.
+          </p>
+          <p>No prior research experience is required.</p>
+          <a class="btn" href="get-involved.html">Student opportunities</a>
+        </div>
+        <aside class="panel" aria-label="Areas students can explore">
+          <h3>Areas you can explore</h3>
+          <ul>
+            <li>Assistive and accessible technology</li>
+            <li>Accessibility</li>
+            <li>Cybersecurity and digital literacy</li>
+            <li>Ethical AI</li>
+          </ul>
+        </aside>
       </div>
     </section>
 
@@ -120,8 +109,29 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p><strong>Inclusive Futures Lab</strong><br>University at Albany · Online</p>
-      <p>Contact: <a href="mailto:CJones-Howe@albany.edu">CJones-Howe@albany.edu</a></p>
+      <div class="footer-grid">
+        <div>
+          <h2>Inclusive Futures Lab</h2>
+          <p>Researching how assistive and emerging technologies, including AI, can safely and ethically support people with intellectual and developmental disabilities, from birth to death.</p>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="research.html">Research</a></li>
+            <li><a href="people.html">People</a></li>
+            <li><a href="get-involved.html">Get Involved</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <p><strong>Location:</strong> Online</p>
+          <p><strong>Email:</strong> <a href="mailto:CJones-Howe@albany.edu">CJones-Howe@albany.edu</a></p>
+          <p>College of Emergency Preparedness, Homeland Security and Cybersecurity, University at Albany</p>
+        </div>
+      </div>
+      <p class="footer-bottom">© 2026 Inclusive Futures Lab, University at Albany. Website by CYBR 201 Group 7.</p>
     </div>
   </footer>
 
