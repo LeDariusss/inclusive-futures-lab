@@ -319,3 +319,14 @@ a:hover {
     padding: 2.5rem 0;
   }
 }
+
+
+/* Accessibility: keyboard navigation */
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+
